@@ -16,8 +16,6 @@ Para facilitar la navegación, la documentación se divide en las siguientes sec
    *Conoce la estructura del sistema en capas limpia (Clean Architecture) del backend, el diseño modular del frontend en React y el modelo de datos relacional de la base de datos PostgreSQL.*
 3. [[Módulos y Requisitos Funcionales]]
    *Consulta el mapa de módulos implementados en esta versión y la cobertura de los requerimientos de la entrega del MVP.*
-4. [[Protocolo de Pruebas de Usabilidad]]
-   *Revisa el diseño experimental y la plantilla para realizar las pruebas de usabilidad obligatorias con estudiantes reales.*
 
 ---
 
