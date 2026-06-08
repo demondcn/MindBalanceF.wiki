@@ -16,3 +16,10 @@ Docker Compose levantará automáticamente el Frontend, el Backend y la base de 
 2. Abre una terminal en la raíz del proyecto y ejecuta:
    ```bash
    docker-compose up --build
+
+3. Docker Compose realizará las siguientes acciones:
+
+* postgres: Construye la base de datos PostgreSQL en el puerto 5432 y ejecuta el script de inicialización de esquemas (Backend/database/init.sql).
+* backend: Configura el entorno de ejecución Node.js, instala dependencias y expone la API en el puerto 3000 (o el indicado en tu .env).
+* frontend: Levanta el servidor de desarrollo de Vite en el puerto 5173.
+* Accede a la interfaz web ingresando a: http://localhost:5173/.
