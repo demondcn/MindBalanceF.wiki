@@ -6,21 +6,21 @@ MindBalance ha sido desarrollado para cubrir todos los requisitos indispensables
 
 ## Módulos Principales del Sistema
 
-### 1. Módulo de Autenticación
+### Módulo de Autenticación
 * **Registro de usuario**: Permite ingresar un nombre para mostrar, correo institucional (`@ibero.edu.co`) y contraseña.
 * **Inicio de sesión**: Flujo seguro con autenticación basada en JWT que expira en 7 días.
 * **Recuperación de contraseña**: Envío simulado de tokens para restablecer el acceso a la cuenta.
 
-### 2. Módulo de Autoevaluación Emocional (Check-in)
+### Módulo de Autoevaluación Emocional (Check-in)
 * **Ingreso diario**: Escala visual interactiva de 1 a 5 con opción de agregar notas cualitativas.
 * **Recomendaciones automáticas**: Sugerencias personalizadas basadas en el nivel emocional reportado.
 * **Alertas preventivas**: Alertas visibles en el Dashboard ante un patrón recurrente de bajo puntaje emocional.
 
-### 3. Módulo de Gestión y Monitoreo de Hábitos
+### Módulo de Gestión y Monitoreo de Hábitos
 * **Configuración personalizada**: Creación de hábitos indicando título, frecuencia, señal desencadenante (`cue`) y color.
 * **Registro rápido**: Completado/desmarcado interactivo directo desde el Dashboard o la sección de Hábitos.
 
-### 4. Módulo Analítico e Historial
+### Módulo Analítico e Historial
 * **Métricas en tiempo real**: Panel superior que despliega promedios de humor, rachas de hábitos activos y estado de recordatorios.
 * **Gráficos analíticos**: Tendencia emocional (últimos 7 días) y gráfico de cumplimiento de hábitos construido con Chart.js.
 * **Edición y eliminación**: Permite corregir o eliminar entradas pasadas de hábitos y registros de humor.
