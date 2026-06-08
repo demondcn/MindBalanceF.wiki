@@ -12,8 +12,8 @@ Para facilitar la navegación, la documentación se divide en las siguientes sec
 
 1. [[Instalación y Despliegue]]
    *Aprende cómo poner en marcha el proyecto localmente utilizando Docker Compose o ejecutándolo de forma manual paso a paso.*
-2. [[Arquitectura y Base de Datos]]
-   *Conoce la estructura del sistema en capas limpia (Clean Architecture) del backend, el diseño modular del frontend en React y el modelo de datos relacional de la base de datos PostgreSQL.*
+2. [[Arquitectura]]
+   *Conoce la estructura del sistema en capas limpia (Clean Architecture) del backend, el diseño modular del frontend en React*
 3. [[Módulos y Requisitos Funcionales]]
    *Consulta el mapa de módulos implementados en esta versión y la cobertura de los requerimientos de la entrega del MVP.*
 
