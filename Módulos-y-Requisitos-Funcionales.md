@@ -33,17 +33,17 @@ La siguiente tabla resume la localización y estado de implementación de cada R
 
 | Código | Requisito Funcional | Componente de Implementación | Estado |
 | :---: | :--- | :--- | :---: |
-| **RF01** | Registro de usuario | `frontend/src/App.tsx` (Vista Autenticación) + `Backend/src/routes/authRoutes.js` | ✅ Listo |
-| **RF02** | Inicio de sesión | `frontend/src/App.tsx` (Vista Autenticación) + `Backend/src/routes/authRoutes.js` | ✅ Listo |
-| **RF03** | Recuperación de contraseña | `frontend/src/App.tsx` + `Backend/src/routes/authRoutes.js` | ✅ Listo |
-| **RF04** | Registro emocional diario | `frontend/src/App.tsx` (Dashboard Check-in) + `Backend/src/routes/emotionLogRoutes.js` | ✅ Listo |
-| **RF05** | Gestión de micro-hábitos | `frontend/src/App.tsx` (Vista Hábitos) + `Backend/src/routes/habitRoutes.js` | ✅ Listo |
-| **RF06** | Seguimiento de hábitos | `frontend/src/App.tsx` (Dashboard) + `Backend/src/routes/habitLogRoutes.js` | ✅ Listo |
-| **RF07** | Dashboard analítico | `frontend/src/App.tsx` (Gráficos Chart.js) + `Backend/src/routes/dashboardRoutes.js` | ✅ Listo |
-| **RF08** | Recomendaciones personalizadas | `frontend/src/App.tsx` + `Backend/src/routes/recommendationRoutes.js` | ✅ Listo |
-| **RF09** | Alertas de riesgo emocional | `frontend/src/lib/insights.ts` + `Backend/src/services/profileService.js` | ✅ Listo |
-| **RF10** | Acceso a canales de bienestar | `frontend/src/App.tsx` (Vista de Canales de Bienestar) | ✅ Listo |
-| **RF11** | Edición de perfil | `frontend/src/App.tsx` (Vista Perfil) + `Backend/src/routes/profileRoutes.js` | ✅ Listo |
-| **RF12** | Configuración de recordatorios | `frontend/src/App.tsx` (Vista Perfil) + `Backend/src/routes/profileRoutes.js` | ✅ Listo |
-| **RF13** | Historial emocional | `frontend/src/App.tsx` (Vista Historial) + `Backend/src/routes/emotionLogRoutes.js` | ✅ Listo |
-| **RF14** | Edición de registros | `frontend/src/App.tsx` (Historial/Hábitos) + Endpoints de tipo `PUT`/`DELETE` | ✅ Listo |
+| **RF01** | Registro de usuario | `frontend/src/App.tsx` (Vista Autenticación) + `Backend/src/routes/authRoutes.js` | Listo |
+| **RF02** | Inicio de sesión | `frontend/src/App.tsx` (Vista Autenticación) + `Backend/src/routes/authRoutes.js` | Listo |
+| **RF03** | Recuperación de contraseña | `frontend/src/App.tsx` + `Backend/src/routes/authRoutes.js` | Listo |
+| **RF04** | Registro emocional diario | `frontend/src/App.tsx` (Dashboard Check-in) + `Backend/src/routes/emotionLogRoutes.js` | Listo |
+| **RF05** | Gestión de micro-hábitos | `frontend/src/App.tsx` (Vista Hábitos) + `Backend/src/routes/habitRoutes.js` | Listo |
+| **RF06** | Seguimiento de hábitos | `frontend/src/App.tsx` (Dashboard) + `Backend/src/routes/habitLogRoutes.js` | Listo |
+| **RF07** | Dashboard analítico | `frontend/src/App.tsx` (Gráficos Chart.js) + `Backend/src/routes/dashboardRoutes.js` | Listo |
+| **RF08** | Recomendaciones personalizadas | `frontend/src/App.tsx` + `Backend/src/routes/recommendationRoutes.js` | Listo |
+| **RF09** | Alertas de riesgo emocional | `frontend/src/lib/insights.ts` + `Backend/src/services/profileService.js` | Listo |
+| **RF10** | Acceso a canales de bienestar | `frontend/src/App.tsx` (Vista de Canales de Bienestar) | Listo |
+| **RF11** | Edición de perfil | `frontend/src/App.tsx` (Vista Perfil) + `Backend/src/routes/profileRoutes.js` | Listo |
+| **RF12** | Configuración de recordatorios | `frontend/src/App.tsx` (Vista Perfil) + `Backend/src/routes/profileRoutes.js` | Listo |
+| **RF13** | Historial emocional | `frontend/src/App.tsx` (Vista Historial) + `Backend/src/routes/emotionLogRoutes.js` | Listo |
+| **RF14** | Edición de registros | `frontend/src/App.tsx` (Historial/Hábitos) + Endpoints de tipo `PUT`/`DELETE` | Listo |
